@@ -17,7 +17,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/arsheenali/codemode-sqlite-mcp/pkg/executor"
+	"github.com/imran31415/codemode-sqlite-mcp/pkg/executor"
 )
 
 func main() {

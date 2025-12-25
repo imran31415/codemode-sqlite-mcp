@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/arsheenali/codemode-sqlite-mcp/pkg/executor"
-	"github.com/arsheenali/codemode-sqlite-mcp/pkg/tools"
+	"github.com/imran31415/codemode-sqlite-mcp/pkg/executor"
+	"github.com/imran31415/codemode-sqlite-mcp/pkg/tools"
 )
 
 // Agent is the codemode agent that generates and executes code

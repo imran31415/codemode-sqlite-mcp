@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/arsheenali/codemode-sqlite-mcp/pkg/tools"
+	"github.com/imran31415/codemode-sqlite-mcp/pkg/tools"
 )
 
 func setupTestDB(t *testing.T) {

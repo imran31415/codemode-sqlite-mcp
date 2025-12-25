@@ -7,13 +7,13 @@ A high-performance SQLite MCP (Model Context Protocol) server with an experiment
 ### Installation
 
 ```bash
-go install github.com/arsheenali/codemode-sqlite-mcp@latest
+go install github.com/imran31415/codemode-sqlite-mcp@latest
 ```
 
 Or build from source:
 
 ```bash
-git clone https://github.com/arsheenali/codemode-sqlite-mcp.git
+git clone https://github.com/imran31415/codemode-sqlite-mcp.git
 cd codemode-sqlite-mcp
 go build -o codemode-sqlite-mcp .
 ```
@@ -222,8 +222,8 @@ import (
     "fmt"
     "log"
 
-    "github.com/arsheenali/codemode-sqlite-mcp/codemode"
-    "github.com/arsheenali/codemode-sqlite-mcp/pkg/tools"
+    "github.com/imran31415/codemode-sqlite-mcp/codemode"
+    "github.com/imran31415/codemode-sqlite-mcp/pkg/tools"
 )
 
 func main() {
@@ -283,8 +283,8 @@ registry.Register(&tools.ToolInfo{
 package main
 
 import (
-    "github.com/arsheenali/codemode-sqlite-mcp/pkg/mcp"
-    "github.com/arsheenali/codemode-sqlite-mcp/pkg/tools"
+    "github.com/imran31415/codemode-sqlite-mcp/pkg/mcp"
+    "github.com/imran31415/codemode-sqlite-mcp/pkg/tools"
 )
 
 func main() {

@@ -17,8 +17,8 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/arsheenali/codemode-sqlite-mcp/pkg/mcp"
-	"github.com/arsheenali/codemode-sqlite-mcp/pkg/tools"
+	"github.com/imran31415/codemode-sqlite-mcp/pkg/mcp"
+	"github.com/imran31415/codemode-sqlite-mcp/pkg/tools"
 )
 
 func main() {

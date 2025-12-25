@@ -1,4 +1,4 @@
-module github.com/arsheenali/codemode-sqlite-mcp
+module github.com/imran31415/codemode-sqlite-mcp
 
 go 1.24.0
 

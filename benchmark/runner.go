@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/arsheenali/codemode-sqlite-mcp/pkg/tools"
+	"github.com/imran31415/codemode-sqlite-mcp/pkg/tools"
 )
 
 // RunFullBenchmark runs all benchmark scenarios

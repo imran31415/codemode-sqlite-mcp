@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/arsheenali/codemode-sqlite-mcp/pkg/validator"
+	"github.com/imran31415/codemode-sqlite-mcp/pkg/validator"
 	"github.com/traefik/yaegi/interp"
 	"github.com/traefik/yaegi/stdlib"
 )

@@ -6,7 +6,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/arsheenali/codemode-sqlite-mcp/benchmark"
+	"github.com/imran31415/codemode-sqlite-mcp/benchmark"
 )
 
 func main() {

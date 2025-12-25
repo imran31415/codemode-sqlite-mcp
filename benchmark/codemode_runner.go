@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/arsheenali/codemode-sqlite-mcp/codemode"
-	"github.com/arsheenali/codemode-sqlite-mcp/pkg/tools"
+	"github.com/imran31415/codemode-sqlite-mcp/codemode"
+	"github.com/imran31415/codemode-sqlite-mcp/pkg/tools"
 )
 
 // CodemodeRunner runs benchmarks using the codemode approach

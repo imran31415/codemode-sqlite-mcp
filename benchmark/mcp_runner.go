@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/arsheenali/codemode-sqlite-mcp/pkg/tools"
+	"github.com/imran31415/codemode-sqlite-mcp/pkg/tools"
 )
 
 // MCPRunner runs benchmarks using the traditional MCP tool-call approach

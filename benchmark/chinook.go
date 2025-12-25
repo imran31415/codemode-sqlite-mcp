@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/arsheenali/codemode-sqlite-mcp/pkg/tools"
+	"github.com/imran31415/codemode-sqlite-mcp/pkg/tools"
 )
 
 // ChinookScenarios returns complex benchmark scenarios using the Chinook database
